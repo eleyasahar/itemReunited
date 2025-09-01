@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ItemReunited</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo"><img src="assets/logo2.png" alt="Logo"></div>
+      <div class="logo-text">ItemReunited</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#found">Found an Item?</a>
+        <a href="#lost">Lost an Item</a>
+
+      </div>
+    </div>
+  </header> 
+
+  <main>
+    <!-- Hero Section -->
+    <section class="container">
+      <div class="hero-content">
+        <h1>Reuniting Lost Items with Their Owners</h1>
+        <p>A simple and honest way to help connect finders and owners, ensuring <br>
+        that a lost wallet or smartphone can find its way home.</p>
+      </div>
+      <div class="buttons">
+        <a href="#found" class="btn">I Found Something</a>
+        <a href="#lost" class="btn">I Lost Something</a>
+      </div>
+    </section>
+
+    <div class="separation"></div>
+
+    <!-- How It Works -->
+    <section class="about" id="about">
+      <h2>How It Works</h2>
+      <div class="grid-container">
+        <div class="step">
+          <h3>1. Find or Lose an Item</h3>
+          <p>Whether you've found a lost item or are missing one of your own, ItemReunited is here to help.</p>
+        </div>
+        <div class="step">
+          <h3>2. Post on Our Site</h3>
+          <p>Create a simple, detailed post with information about the item and where it was lost or found.</p>
+        </div>
+        <div class="step">
+          <h3>3. Reunite</h3>
+          <p>Once a match is made, you'll be connected to arrange for the safe return of the item.</p>
+        </div>
+      </div>
+    </section>  
+<div class="separation"></div>
+    <!-- Found Form -->
+    <section class="lost-1" id="found">
+      <div class="found">
+        <h2>Found Something?</h2>
+        <p>Thank you for your honesty! Please provide some details about the item you found.</p>
+        <form action="#" method="post" enctype="multipart/form-data">
+          <div class="flex-item">
+            <label for="item-name-found">Item Name</label>
+            <input type="text" id="item-name-found" name="item-name" placeholder="Wallet, mobile..." required>
+          </div>
+          <div class="flex-item">
+            <label for="found-category">Item Category</label>
+            <select id="found-category" name="found-category" required>
+              <option value="">Select Category</option>
+              <option value="non-electronic">Non-Electronic Devices</option>
+              <option value="electronic">Electronic Devices</option>
+            </select>
+          </div>
+          <div class="flex-item">
+            <label for="found-location">Location Found</label>
+            <input type="text" id="found-location" name="found" placeholder="e.g., Batla House Okhla" required>
+          </div>
+          <div class="flex-item">
+            <label for="email-found">Enter your Email</label>
+            <input type="email" id="email-found" name="email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="flex-item">
+            <label for="contact-found">Contact Number</label>
+            <input type="tel" id="contact-found" name="contact" placeholder="+91 12345 67890" required>
+          </div>
+          <div class="flex-item">
+            <label for="description-found">Description</label>
+            <textarea id="description-found" name="description" rows="4" placeholder="e.g., contains a driver's license and some cards. No cash." required></textarea>
+          </div>
+          <div class="flex-item">
+            <label for="image-found">Upload an Image (optional)</label>
+            <input type="file" id="image-found" name="image" accept="image/*">
+          </div>
+          <div class="text-item">
+            <center><button type="submit">Post Item</button></center>
+          </div>
+        </form>
+      </div>
+    </section>
+<div class="separation"></div>
+    <!-- Lost Form -->
+    <section class="found-1" id="lost">
+      <div class="found">
+        <h2>Lost Something?</h2>
+        <p>Don't lose hope! Post the details of your missing item, and we'll help you find it.</p>
+        <form action="#" method="post" enctype="multipart/form-data">
+          <div class="flex-item">
+            <label for="item-name-lost">Item Name</label>
+            <input type="text" id="item-name-lost" name="item-name" placeholder="Wallet, mobile..." required>
+          </div>
+          <div class="flex-item">
+            <label for="lost-category">Item Category</label>
+            <select id="lost-category" name="lost-category" required>
+              <option value="">Select Category</option>
+              <option value="non-electronic">Non-Electronic Devices</option>
+              <option value="electronic">Electronic Devices</option>
+            </select>
+          </div>
+          <div class="flex-item">
+            <label for="lost-location">Location Lost</label>
+            <input type="text" id="lost-location" name="lost" placeholder="e.g., Batla House Okhla" required>
+          </div>
+          <div class="flex-item">
+            <label for="email-lost">Enter your Email</label>
+            <input type="email" id="email-lost" name="email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="flex-item">
+            <label for="contact-lost">Contact Number</label>
+            <input type="tel" id="contact-lost" name="contact" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="flex-item">
+            <label for="description-lost">Description</label>
+            <textarea id="description-lost" name="description" rows="4" placeholder="e.g., contains a driver's license and some cards. No cash." required></textarea>
+          </div>
+          <div class="flex-item">
+            <label for="image-lost">Upload an Image (optional)</label>
+            <input type="file" id="image-lost" name="image" accept="image/*">
+          </div>
+          <div class="text-item">
+            <center><button type="submit">Post Item</button></center>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="assets/logo2.png" alt="Logo">
+      <h2>ItemReunited</h2>
+      <p>Connecting finders and owners with honesty & trust.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Report Lost</a></li>
+        <li><a href="#">Found Items</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: support@itemreunited.com</p>
+      <p>Phone: +91 12345 67890</p>
+      <p>Location: New Delhi, India</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 ItemReunited. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
